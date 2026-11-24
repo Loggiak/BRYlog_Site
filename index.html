@@ -692,7 +692,7 @@ html.js .faq-item.open .faq-panel-inner{ opacity:1; transform:none; }
 }
 .footer-legal details[open] summary::before{ content:"–"; }
 .footer-legal summary::-webkit-details-marker{ display:none; }
-.footer-legal p{ color:var(--slate-4); font-size:.9rem; max-width:75ch; }
+.footer-legal p{ color:var(--slate-4); font-size:.9rem; max-width:75ch; white-space:pre-line; }
 .footer-copy{
   max-width:var(--maxw); margin:34px auto 0; padding:0 var(--pad-x);
   color:#8291a9; font-size:.82rem; font-family:var(--font-mono);
@@ -1269,7 +1269,7 @@ html.js .faq-item.open .faq-panel-inner{ opacity:1; transform:none; }
       </article>
     </div>
 
-    <p class="pricing-note" data-reveal data-i18n="pricing.note">Lanzamiento próximamente. Escríbenos a contact@brylog.com y te avisamos.</p>
+    <p class="pricing-note" data-reveal data-i18n="pricing.note">Lanzamiento próximamente. Escríbenos a contact@brylog.com y te avisamos. IVA no aplicable, art. 293 B del CGI (Francia).</p>
   </div>
 </section>
 
@@ -1436,18 +1436,64 @@ html.js .faq-item.open .faq-panel-inner{ opacity:1; transform:none; }
     <nav class="footer-links" aria-label="Legal">
       <a href="#legal-mentions" data-i18n="footer.legal">Aviso legal</a>
       <a href="#legal-privacy" data-i18n="footer.privacy">Privacidad</a>
+      <a href="#legal-terms" data-i18n="footer.terms">Condiciones de venta</a>
     </nav>
   </div>
 
-  <!-- Sections légales repliées : TEXTES À COMPLÉTER -->
+  <!-- Sections légales repliées -->
   <div class="footer-legal">
     <details id="legal-mentions">
       <summary data-i18n="footer.legal">Aviso legal</summary>
-      <p data-i18n="footer.legalBody">[A COMPLETER] — Editor del sitio, forma jurídica, dirección, responsable de publicación, alojamiento. Este texto es provisional y debe sustituirse antes de la puesta en línea.</p>
+      <p data-i18n="footer.legalBody">Editor del sitio: Bryan Leclerc EI (empresario individual), nombre comercial BRYLOG.
+SIRET: 948 328 562 00038 · Código APE: 6201Z.
+Dirección: 33 rue de Nancy, 06400 Cannes, Francia.
+Contacto: contact@brylog.com
+Responsable de la publicación: Bryan Leclerc.
+Alojamiento: GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Estados Unidos.</p>
     </details>
     <details id="legal-privacy">
       <summary data-i18n="footer.privacy">Política de privacidad</summary>
-      <p data-i18n="footer.privacyBody">[A COMPLETER] — Datos recogidos, finalidad, base legal, conservación, derechos de las personas y contacto. Este texto es provisional y debe sustituirse antes de la puesta en línea.</p>
+      <p data-i18n="footer.privacyBody">Responsable del tratamiento: Bryan Leclerc EI (BRYLOG), 33 rue de Nancy, 06400 Cannes, Francia. Contacto: contact@brylog.com
+
+Este sitio: sin cookies, sin herramientas de medición de audiencia, sin formularios. Solo se guarda tu idioma de visualización, en tu navegador. El alojamiento (GitHub) puede registrar datos técnicos de conexión, como la dirección IP.
+
+Si nos escribes: tu correo y tu mensaje solo se usan para responderte.
+
+Cuenta y licencia del software: correo, nombre, contraseña, idioma y un identificador del ordenador en el que se activa la licencia. Estos datos sirven para crear tu cuenta, comprobar tu licencia y enviarte los correos de servicio (base legal: ejecución del contrato).
+
+Pago: lo gestiona Stripe. BRYLOG no ve ni conserva el número de tu tarjeta.
+
+Tus informes y los datos de tus pacientes y de sus propietarios se quedan en tu ordenador. No se envían a BRYLOG.
+
+Dictado por voz: el reconocimiento se hace en tu ordenador. Si el motor local no está instalado, la grabación de voz se envía al servicio de reconocimiento de voz de Google para transcribirla.
+
+Proveedores que tratan datos por nuestra cuenta: GitHub (sitio), Render (servidor de licencias), Supabase (base de datos), Brevo (correos), Stripe (pago). Algunos pueden tratar datos fuera de la Unión Europea, con las garantías previstas por el RGPD. Tus datos no se venden ni se ceden.
+
+Conservación: los datos de la cuenta se guardan mientras la cuenta exista y, después, 3 años como máximo; las facturas, 10 años (obligación legal).
+
+Tus derechos: acceso, rectificación, supresión, limitación, oposición y portabilidad, escribiendo a contact@brylog.com. También puedes reclamar ante la autoridad francesa de protección de datos (CNIL, cnil.fr) o la de tu país.</p>
+    </details>
+    <details id="legal-terms">
+      <summary data-i18n="footer.terms">Condiciones de venta</summary>
+      <p data-i18n="footer.termsBody">Vendedor: Bryan Leclerc EI (BRYLOG), SIRET 948 328 562 00038, 33 rue de Nancy, 06400 Cannes, Francia. Estas condiciones se aplican a toda suscripción al software BRYlog.
+
+Clientes: BRYlog está reservado a profesionales (veterinarios y centros veterinarios) que lo usan en el marco de su actividad.
+
+Prueba: 30 días gratis, sin tarjeta y sin obligación de compra.
+
+Precio: 35 € al mes o 385 € al año. IVA no aplicable, art. 293 B del CGI (Francia). El pago se hace con tarjeta, a través de Stripe, al inicio de cada periodo. La suscripción se renueva automáticamente en cada vencimiento. Cualquier cambio de precio se anuncia por correo al menos 30 días antes.
+
+Licencia: la suscripción da un derecho de uso personal, no exclusivo e intransferible, en un ordenador a la vez. La licencia puede pasarse a otro ordenador. El software sigue siendo propiedad de su editor. Comprueba la licencia en línea y funciona sin conexión hasta 7 días seguidos.
+
+Baja: en cualquier momento, sin penalización, escribiendo a contact@brylog.com. El software sigue disponible hasta el final del periodo ya pagado.
+
+Reembolso: los periodos ya iniciados no se reembolsan, ni siquiera en parte. La prueba gratuita permite probar el software antes de cualquier pago.
+
+Responsabilidad: BRYlog es una ayuda a la redacción. El veterinario revisa y valida cada informe; es el único responsable de su contenido, de sus diagnósticos, de sus prescripciones y de las dosis indicadas. Los datos se guardan en el ordenador del cliente, que se encarga de sus copias de seguridad. La responsabilidad de BRYLOG se limita a los importes pagados por el cliente en los últimos 12 meses.
+
+Datos personales: consulta la política de privacidad.
+
+Ley aplicable: derecho francés. En caso de litigio, y a falta de acuerdo amistoso, son competentes los tribunales del lugar de establecimiento del vendedor.</p>
     </details>
   </div>
 
@@ -1839,9 +1885,9 @@ html.js .faq-item.open .faq-panel-inner{ opacity:1; transform:none; }
       en: "Every feature included"
     },
     "pricing.note": {
-      es: "Lanzamiento próximamente. Escríbenos a contact@brylog.com y te avisamos.",
-      fr: "Lancement prochainement. Écrivez à contact@brylog.com pour être prévenu.",
-      en: "Launching soon. Write to contact@brylog.com and we'll keep you posted."
+      es: "Lanzamiento próximamente. Escríbenos a contact@brylog.com y te avisamos. IVA no aplicable, art. 293 B del CGI (Francia).",
+      fr: "Lancement prochainement. Écrivez à contact@brylog.com pour être prévenu. TVA non applicable, art. 293 B du CGI.",
+      en: "Launching soon. Write to contact@brylog.com and we'll keep you posted. VAT not applicable, art. 293 B of the French CGI."
     },
 
     /* --- FAQ --- */
@@ -1955,15 +2001,21 @@ html.js .faq-item.open .faq-panel-inner{ opacity:1; transform:none; }
     "footer.contact": { es: "Contacto:", fr: "Contact :", en: "Contact:" },
     "footer.legal":   { es: "Aviso legal", fr: "Mentions légales", en: "Legal notice" },
     "footer.privacy": { es: "Política de privacidad", fr: "Politique de confidentialité", en: "Privacy policy" },
+    "footer.terms":   { es: "Condiciones de venta", fr: "Conditions de vente", en: "Terms of sale" },
+    "footer.termsBody": {
+      es: "Vendedor: Bryan Leclerc EI (BRYLOG), SIRET 948 328 562 00038, 33 rue de Nancy, 06400 Cannes, Francia. Estas condiciones se aplican a toda suscripción al software BRYlog.\n\nClientes: BRYlog está reservado a profesionales (veterinarios y centros veterinarios) que lo usan en el marco de su actividad.\n\nPrueba: 30 días gratis, sin tarjeta y sin obligación de compra.\n\nPrecio: 35 € al mes o 385 € al año. IVA no aplicable, art. 293 B del CGI (Francia). El pago se hace con tarjeta, a través de Stripe, al inicio de cada periodo. La suscripción se renueva automáticamente en cada vencimiento. Cualquier cambio de precio se anuncia por correo al menos 30 días antes.\n\nLicencia: la suscripción da un derecho de uso personal, no exclusivo e intransferible, en un ordenador a la vez. La licencia puede pasarse a otro ordenador. El software sigue siendo propiedad de su editor. Comprueba la licencia en línea y funciona sin conexión hasta 7 días seguidos.\n\nBaja: en cualquier momento, sin penalización, escribiendo a contact@brylog.com. El software sigue disponible hasta el final del periodo ya pagado.\n\nReembolso: los periodos ya iniciados no se reembolsan, ni siquiera en parte. La prueba gratuita permite probar el software antes de cualquier pago.\n\nResponsabilidad: BRYlog es una ayuda a la redacción. El veterinario revisa y valida cada informe; es el único responsable de su contenido, de sus diagnósticos, de sus prescripciones y de las dosis indicadas. Los datos se guardan en el ordenador del cliente, que se encarga de sus copias de seguridad. La responsabilidad de BRYLOG se limita a los importes pagados por el cliente en los últimos 12 meses.\n\nDatos personales: consulta la política de privacidad.\n\nLey aplicable: derecho francés. En caso de litigio, y a falta de acuerdo amistoso, son competentes los tribunales del lugar de establecimiento del vendedor.",
+      fr: "Vendeur : Bryan Leclerc EI (BRYLOG), SIRET 948 328 562 00038, 33 rue de Nancy, 06400 Cannes, France. Ces conditions s'appliquent à tout abonnement au logiciel BRYlog.\n\nClients : BRYlog est réservé aux professionnels (vétérinaires et structures vétérinaires) qui l'utilisent dans le cadre de leur activité.\n\nEssai : 30 jours gratuits, sans carte bancaire et sans obligation d'achat.\n\nPrix : 35 € par mois ou 385 € par an. TVA non applicable, art. 293 B du CGI. Le paiement se fait par carte, via Stripe, au début de chaque période. L'abonnement se renouvelle automatiquement à chaque échéance. Tout changement de prix est annoncé par e-mail au moins 30 jours avant.\n\nLicence : l'abonnement donne un droit d'utilisation personnel, non exclusif et non cessible, sur un ordinateur à la fois. La licence peut être transférée sur un autre ordinateur. Le logiciel reste la propriété de son éditeur. Il vérifie la licence en ligne et fonctionne sans connexion jusqu'à 7 jours d'affilée.\n\nRésiliation : à tout moment, sans pénalité, en écrivant à contact@brylog.com. Le logiciel reste utilisable jusqu'à la fin de la période déjà payée.\n\nRemboursement : les périodes commencées ne sont pas remboursées, même en partie. L'essai gratuit permet de tester le logiciel avant tout paiement.\n\nResponsabilité : BRYlog est une aide à la rédaction. Le vétérinaire relit et valide chaque compte rendu ; il reste seul responsable de son contenu, de ses diagnostics, de ses prescriptions et des doses indiquées. Les données sont enregistrées sur l'ordinateur du client, qui se charge de leur sauvegarde. La responsabilité de BRYLOG est limitée aux sommes payées par le client au cours des 12 derniers mois.\n\nDonnées personnelles : voir la politique de confidentialité.\n\nDroit applicable : droit français. En cas de litige, et à défaut d'accord amiable, les tribunaux du lieu d'établissement du vendeur sont compétents.",
+      en: "Seller: Bryan Leclerc EI (BRYLOG), SIRET 948 328 562 00038, 33 rue de Nancy, 06400 Cannes, France. These terms apply to every subscription to the BRYlog software.\n\nCustomers: BRYlog is reserved for professionals (veterinarians and veterinary practices) using it for their business.\n\nTrial: 30 days free, with no card and no obligation to buy.\n\nPrice: €35 per month or €385 per year. VAT not applicable, art. 293 B of the French CGI. Payment is made by card, through Stripe, at the start of each period. The subscription renews automatically at each due date. Any price change is announced by email at least 30 days in advance.\n\nLicence: the subscription grants a personal, non-exclusive, non-transferable right of use, on one computer at a time. The licence can be moved to another computer. The software remains the property of its publisher. It checks the licence online and works offline for up to 7 days in a row.\n\nCancellation: at any time, with no penalty, by writing to contact@brylog.com. The software remains usable until the end of the period already paid for.\n\nRefunds: periods already started are not refunded, even in part. The free trial lets you test the software before any payment.\n\nLiability: BRYlog is a writing aid. The veterinarian reviews and approves each report and remains solely responsible for its content, diagnoses, prescriptions and stated doses. Data is stored on the customer's computer, and the customer is responsible for backing it up. BRYLOG's liability is limited to the amounts paid by the customer over the last 12 months.\n\nPersonal data: see the privacy policy.\n\nGoverning law: French law. In the event of a dispute, and failing an amicable settlement, the courts of the seller's place of business have jurisdiction."
+    },
     "footer.legalBody": {
-      es: "[A COMPLETER] — Editor del sitio, forma jurídica, dirección, responsable de publicación, alojamiento. Texto provisional: sustituir antes de la puesta en línea.",
-      fr: "[A COMPLETER] — Éditeur du site, forme juridique, adresse, responsable de publication, hébergeur. Texte provisoire : à remplacer avant la mise en ligne.",
-      en: "[A COMPLETER] — Site publisher, legal form, address, publishing director, hosting provider. Placeholder text: replace before going live."
+      es: "Editor del sitio: Bryan Leclerc EI (empresario individual), nombre comercial BRYLOG.\nSIRET: 948 328 562 00038 · Código APE: 6201Z.\nDirección: 33 rue de Nancy, 06400 Cannes, Francia.\nContacto: contact@brylog.com\nResponsable de la publicación: Bryan Leclerc.\nAlojamiento: GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Estados Unidos.",
+      fr: "Éditeur du site : Bryan Leclerc EI (entrepreneur individuel), nom commercial BRYLOG.\nSIRET : 948 328 562 00038 · Code APE : 6201Z.\nAdresse : 33 rue de Nancy, 06400 Cannes, France.\nContact : contact@brylog.com\nDirecteur de la publication : Bryan Leclerc.\nHébergeur : GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.",
+      en: "Site publisher: Bryan Leclerc EI (sole proprietor), trading as BRYLOG.\nSIRET: 948 328 562 00038 · APE code: 6201Z.\nAddress: 33 rue de Nancy, 06400 Cannes, France.\nContact: contact@brylog.com\nPublishing director: Bryan Leclerc.\nHosting provider: GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA."
     },
     "footer.privacyBody": {
-      es: "[A COMPLETER] — Datos recogidos, finalidad, base legal, conservación, derechos de las personas y contacto. Texto provisional: sustituir antes de la puesta en línea.",
-      fr: "[A COMPLETER] — Données collectées, finalités, base légale, durées de conservation, droits des personnes et contact. Texte provisoire : à remplacer avant la mise en ligne.",
-      en: "[A COMPLETER] — Data collected, purposes, legal basis, retention, individual rights and contact. Placeholder text: replace before going live."
+      es: "Responsable del tratamiento: Bryan Leclerc EI (BRYLOG), 33 rue de Nancy, 06400 Cannes, Francia. Contacto: contact@brylog.com\n\nEste sitio: sin cookies, sin herramientas de medición de audiencia, sin formularios. Solo se guarda tu idioma de visualización, en tu navegador. El alojamiento (GitHub) puede registrar datos técnicos de conexión, como la dirección IP.\n\nSi nos escribes: tu correo y tu mensaje solo se usan para responderte.\n\nCuenta y licencia del software: correo, nombre, contraseña, idioma y un identificador del ordenador en el que se activa la licencia. Estos datos sirven para crear tu cuenta, comprobar tu licencia y enviarte los correos de servicio (base legal: ejecución del contrato).\n\nPago: lo gestiona Stripe. BRYLOG no ve ni conserva el número de tu tarjeta.\n\nTus informes y los datos de tus pacientes y de sus propietarios se quedan en tu ordenador. No se envían a BRYLOG.\n\nDictado por voz: el reconocimiento se hace en tu ordenador. Si el motor local no está instalado, la grabación de voz se envía al servicio de reconocimiento de voz de Google para transcribirla.\n\nProveedores que tratan datos por nuestra cuenta: GitHub (sitio), Render (servidor de licencias), Supabase (base de datos), Brevo (correos), Stripe (pago). Algunos pueden tratar datos fuera de la Unión Europea, con las garantías previstas por el RGPD. Tus datos no se venden ni se ceden.\n\nConservación: los datos de la cuenta se guardan mientras la cuenta exista y, después, 3 años como máximo; las facturas, 10 años (obligación legal).\n\nTus derechos: acceso, rectificación, supresión, limitación, oposición y portabilidad, escribiendo a contact@brylog.com. También puedes reclamar ante la autoridad francesa de protección de datos (CNIL, cnil.fr) o la de tu país.",
+      fr: "Responsable du traitement : Bryan Leclerc EI (BRYLOG), 33 rue de Nancy, 06400 Cannes, France. Contact : contact@brylog.com\n\nCe site : aucun cookie, aucun outil de mesure d'audience, aucun formulaire. Seule votre langue d'affichage est mémorisée, dans votre navigateur. L'hébergeur (GitHub) peut enregistrer des données techniques de connexion, comme l'adresse IP.\n\nSi vous nous écrivez : votre adresse e-mail et votre message servent uniquement à vous répondre.\n\nCompte et licence du logiciel : e-mail, nom, mot de passe, langue, et un identifiant de l'ordinateur sur lequel la licence est activée. Ces données servent à créer votre compte, vérifier votre licence et vous envoyer les e-mails de service (base légale : exécution du contrat).\n\nPaiement : il est traité par Stripe. BRYLOG ne voit ni ne conserve votre numéro de carte.\n\nVos comptes rendus et les données de vos patients et de leurs propriétaires restent sur votre ordinateur. Ils ne sont pas envoyés à BRYLOG.\n\nDictée vocale : la reconnaissance se fait sur votre ordinateur. Si le moteur local n'est pas installé, l'enregistrement de la voix est envoyé au service de reconnaissance vocale de Google pour être transcrit.\n\nPrestataires qui traitent des données pour notre compte : GitHub (site), Render (serveur de licences), Supabase (base de données), Brevo (e-mails), Stripe (paiement). Certains peuvent traiter des données hors de l'Union européenne, dans le cadre des garanties prévues par le RGPD. Vos données ne sont ni vendues ni cédées.\n\nConservation : les données du compte sont gardées tant que le compte existe, puis 3 ans au plus ; les factures, 10 ans (obligation légale).\n\nVos droits : accès, rectification, effacement, limitation, opposition et portabilité, en écrivant à contact@brylog.com. Vous pouvez aussi saisir la CNIL (cnil.fr).",
+      en: "Data controller: Bryan Leclerc EI (BRYLOG), 33 rue de Nancy, 06400 Cannes, France. Contact: contact@brylog.com\n\nThis site: no cookies, no analytics, no forms. Only your display language is stored, in your browser. The hosting provider (GitHub) may record technical connection data such as your IP address.\n\nIf you write to us: your email address and message are used only to reply to you.\n\nSoftware account and licence: email, name, password, language, and an identifier of the computer on which the licence is activated. This data is used to create your account, check your licence and send you service emails (legal basis: performance of the contract).\n\nPayment: handled by Stripe. BRYLOG never sees or stores your card number.\n\nYour reports and the data of your patients and their owners stay on your computer. They are not sent to BRYLOG.\n\nVoice dictation: recognition runs on your computer. If the local engine is not installed, the voice recording is sent to Google's speech recognition service to be transcribed.\n\nProviders processing data on our behalf: GitHub (site), Render (licence server), Supabase (database), Brevo (emails), Stripe (payment). Some may process data outside the European Union, under the safeguards provided by the GDPR. Your data is never sold or shared.\n\nRetention: account data is kept for as long as the account exists, then for up to 3 years; invoices for 10 years (legal requirement).\n\nYour rights: access, rectification, erasure, restriction, objection and portability, by writing to contact@brylog.com. You may also lodge a complaint with the French data protection authority (CNIL, cnil.fr)."
     },
     "footer.made": {
       es: "Creado por y para veterinarios.",

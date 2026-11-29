@@ -707,7 +707,7 @@ html.js .faq-item.open .faq-panel-inner{ opacity:1; transform:none; }
   background:var(--ink); color:#fff;
   border:1px solid var(--slate-3); border-left:3px solid var(--accent);
   border-radius:10px; padding:16px 22px;
-  max-width:min(92vw, 480px);
+  width:max-content; max-width:min(92vw, 480px);
   font-size:.94rem; line-height:1.55;
   box-shadow:0 22px 44px -18px rgba(0,0,0,.5);
   transition:transform .35s cubic-bezier(.2,.9,.3,1.2), opacity .3s ease;
@@ -833,10 +833,7 @@ html.js .faq-item.open .faq-panel-inner{ opacity:1; transform:none; }
       <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
     </div>
 
-    <button type="button" class="btn btn--primary btn--soon js-soon">
-      <span class="dot" aria-hidden="true"></span>
-      <span data-i18n="cta.soon">Muy pronto</span>
-    </button>
+    <a class="btn btn--primary btn--soon js-download" href="https://github.com/Loggiak/BRYlog_Site/releases/download/v1.0/BRYlog-Installation-1.0.exe"><span data-i18n="cta.downloadShort">Descargar</span></a>
   </div>
 </header>
 
@@ -857,12 +854,9 @@ html.js .faq-item.open .faq-panel-inner{ opacity:1; transform:none; }
         <li data-i18n="hero.mod4">TAC</li>
       </ul>
       <div class="btn-row">
-        <button type="button" class="btn btn--primary btn--soon js-soon">
-          <span class="dot" aria-hidden="true"></span>
-          <span data-i18n="cta.soon">Muy pronto</span>
-        </button>
+        <a class="btn btn--primary btn--soon js-download" href="https://github.com/Loggiak/BRYlog_Site/releases/download/v1.0/BRYlog-Installation-1.0.exe"><span data-i18n="cta.download">Descargar para Windows</span></a>
       </div>
-      <p class="hero-note" data-i18n="hero.note">Windows · 30 días de prueba gratis · sin tarjeta</p>
+      <p class="hero-note" data-i18n="hero.note">Windows · 30 días de prueba gratis · sin tarjeta · Mac más adelante</p>
     </div>
 
     <div class="hero-visual" data-reveal>
@@ -871,7 +865,7 @@ html.js .faq-item.open .faq-panel-inner{ opacity:1; transform:none; }
       <svg id="mv" class="mv" viewBox="0 0 920 540" role="img" tabindex="0" aria-label="Animación: las casillas de la exploración se marcan y el informe Word se redacta solo.">
 
         <!-- annotations "machine" en périphérie, façon écran d'échographe -->
-        <text class="mv-frame-label" x="40"  y="34">BRYLOG&#160;PRO</text>
+        <text class="mv-frame-label" x="40"  y="34">BRYLOG</text>
         <text class="mv-frame-label" x="880" y="34"  text-anchor="end">MODO&#160;B&#160;&#160;12&#160;cm</text>
         <text class="mv-frame-label" x="40"  y="522">GAN&#160;72&#160;dB</text>
         <text class="mv-frame-label" x="880" y="522" text-anchor="end">34&#160;fps</text>
@@ -1243,9 +1237,7 @@ html.js .faq-item.open .faq-panel-inner{ opacity:1; transform:none; }
           <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path class="tick" d="M2.5 8.5l3.5 4 7-9"/></svg><span data-i18n="pricing.li3">Sin permanencia: cancela cuando quieras</span></li>
           <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path class="tick" d="M2.5 8.5l3.5 4 7-9"/></svg><span data-i18n="pricing.li4">Todas las funciones incluidas</span></li>
         </ul>
-        <button type="button" class="btn btn--disabled js-soon" aria-disabled="true">
-          <span data-i18n="cta.soon">Muy pronto</span>
-        </button>
+        <a class="btn btn--primary js-download" href="https://github.com/Loggiak/BRYlog_Site/releases/download/v1.0/BRYlog-Installation-1.0.exe"><span data-i18n="cta.trial">Probar 30 días gratis</span></a>
       </article>
 
       <!-- Formule annuelle (mise en avant) -->
@@ -1263,13 +1255,11 @@ html.js .faq-item.open .faq-panel-inner{ opacity:1; transform:none; }
           <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path class="tick" d="M2.5 8.5l3.5 4 7-9"/></svg><span data-i18n="pricing.li3">Sin permanencia: cancela cuando quieras</span></li>
           <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path class="tick" d="M2.5 8.5l3.5 4 7-9"/></svg><span data-i18n="pricing.li4">Todas las funciones incluidas</span></li>
         </ul>
-        <button type="button" class="btn btn--disabled js-soon" aria-disabled="true">
-          <span data-i18n="cta.soon">Muy pronto</span>
-        </button>
+        <a class="btn btn--primary js-download" href="https://github.com/Loggiak/BRYlog_Site/releases/download/v1.0/BRYlog-Installation-1.0.exe"><span data-i18n="cta.trial">Probar 30 días gratis</span></a>
       </article>
     </div>
 
-    <p class="pricing-note" data-reveal data-i18n="pricing.note">Lanzamiento próximamente. Escríbenos a contact@brylog.com y te avisamos. IVA no aplicable, art. 293 B del CGI (Francia).</p>
+    <p class="pricing-note" data-reveal data-i18n="pricing.note">Solo para Windows por ahora; la versión para Mac llegará más adelante. Al instalarlo, Windows puede mostrar un aviso de seguridad: es habitual con un programa nuevo. IVA no aplicable, art. 293 B del CGI (Francia).</p>
   </div>
 </section>
 
@@ -1613,11 +1603,25 @@ Ley aplicable: derecho francés. En caso de litigio, y a falta de acuerdo amisto
     "nav.faq":      { es: "FAQ",           fr: "FAQ",            en: "FAQ" },
 
     /* --- bouton principal + message discret --- */
-    "cta.soon": { es: "Muy pronto", fr: "Bientôt disponible", en: "Coming soon" },
+    "cta.download": {
+      es: "Descargar para Windows",
+      fr: "Télécharger pour Windows",
+      en: "Download for Windows"
+    },
+    "cta.downloadShort": {
+      es: "Descargar",
+      fr: "Télécharger",
+      en: "Download"
+    },
+    "cta.trial": {
+      es: "Probar 30 días gratis",
+      fr: "Essayer 30 jours gratuitement",
+      en: "Try free for 30 days"
+    },
     "toast.msg": {
-      es: "BRYlog llega muy pronto. Escríbenos a {mail} y te avisaremos el día del lanzamiento.",
-      fr: "BRYlog arrive bientôt. Écrivez-nous à {mail} et nous vous préviendrons le jour de la sortie.",
-      en: "BRYlog is almost here. Write to {mail} and we'll let you know the day it launches."
+      es: "La descarga ha empezado (866 MB). Al abrir el instalador, Windows puede mostrar el aviso «Windows protegió su PC»: pulsa «Más información» y luego «Ejecutar de todas formas».",
+      fr: "Le téléchargement démarre (866 Mo). À l'ouverture de l'installateur, Windows peut afficher « Windows a protégé votre ordinateur » : cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ».",
+      en: "Your download is starting (866 MB). When you open the installer, Windows may show “Windows protected your PC”: click “More info”, then “Run anyway”."
     },
 
     /* --- accroche --- */
@@ -1646,9 +1650,9 @@ Ley aplicable: derecho francés. En caso de litigio, y a falta de acuerdo amisto
       en: "Supported imaging modalities"
     },
     "hero.note": {
-      es: "Windows · 30 días de prueba gratis · sin tarjeta",
-      fr: "Windows · 30 jours d'essai gratuit · sans carte bancaire",
-      en: "Windows · 30-day free trial · no credit card"
+      es: "Windows · 30 días de prueba gratis · sin tarjeta · Mac más adelante",
+      fr: "Windows · 30 jours d'essai gratuit · sans carte bancaire · Mac plus tard",
+      en: "Windows · 30-day free trial · no credit card · Mac coming later"
     },
     "hero.replay": { es: "clic — repetir", fr: "clic — rejouer", en: "click — replay" },
 
@@ -1885,9 +1889,9 @@ Ley aplicable: derecho francés. En caso de litigio, y a falta de acuerdo amisto
       en: "Every feature included"
     },
     "pricing.note": {
-      es: "Lanzamiento próximamente. Escríbenos a contact@brylog.com y te avisamos. IVA no aplicable, art. 293 B del CGI (Francia).",
-      fr: "Lancement prochainement. Écrivez à contact@brylog.com pour être prévenu. TVA non applicable, art. 293 B du CGI.",
-      en: "Launching soon. Write to contact@brylog.com and we'll keep you posted. VAT not applicable, art. 293 B of the French CGI."
+      es: "Solo para Windows por ahora; la versión para Mac llegará más adelante. Al instalarlo, Windows puede mostrar un aviso de seguridad: es habitual con un programa nuevo. IVA no aplicable, art. 293 B del CGI (Francia).",
+      fr: "Pour Windows uniquement pour l'instant ; la version Mac viendra plus tard. À l'installation, Windows peut afficher un avertissement de sécurité : c'est habituel pour un logiciel récent. TVA non applicable, art. 293 B du CGI.",
+      en: "Windows only for now; the Mac version will come later. During installation, Windows may show a security warning: this is usual for new software. VAT not applicable, art. 293 B of the French CGI."
     },
 
     /* --- FAQ --- */
@@ -2188,22 +2192,24 @@ Ley aplicable: derecho francés. En caso de litigio, y a falta de acuerdo amisto
     var parts = msg.split("{mail}");
     toast.textContent = "";
     toast.appendChild(document.createTextNode(parts[0]));
-    var a = document.createElement("a");
-    a.href = "mailto:contact@brylog.com";
-    a.textContent = "contact@brylog.com";
-    toast.appendChild(a);
-    if (parts[1]) toast.appendChild(document.createTextNode(parts[1]));
+    if (parts.length > 1){
+      var a = document.createElement("a");
+      a.href = "mailto:contact@brylog.com";
+      a.textContent = "contact@brylog.com";
+      toast.appendChild(a);
+      toast.appendChild(document.createTextNode(parts[1]));
+    }
 
     toast.classList.add("show");
     if (toastTimer) clearTimeout(toastTimer);
-    toastTimer = window.setTimeout(hideToast, 8000);
+    toastTimer = window.setTimeout(hideToast, 20000);
   }
   function hideToast(){
     toast.classList.remove("show");
     if (toastTimer){ clearTimeout(toastTimer); toastTimer = null; }
   }
 
-  document.querySelectorAll(".js-soon").forEach(function(btn){
+  document.querySelectorAll(".js-download").forEach(function(btn){
     btn.addEventListener("click", showToast);
   });
   document.addEventListener("keydown", function(e){
@@ -2220,7 +2226,7 @@ Ley aplicable: derecho francés. En caso de litigio, y a falta de acuerdo amisto
   document.addEventListener("click", function(e){
     if (toast.classList.contains("show") &&
         !toast.contains(e.target) &&
-        !e.target.closest(".js-soon")) hideToast();
+        !e.target.closest(".js-download")) hideToast();
   });
 
 
